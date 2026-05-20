@@ -1,0 +1,16 @@
+{
+  "name": "excel-scheduler",
+  "version": "1.0.0",
+  "private": false,
+  "main": "scripts/sendSheet.js",
+  "type": "commonjs",
+  "scripts": {
+    "send": "node scripts/sendSheet.js"
+  },
+  "dependencies": {
+    "google-spreadsheet": "^4.1.0",
+    "google-auth-library": "^9.4.2",
+    "nodemailer": "^6.9.9",
+    "dotenv": "^16.4.5"
+  }
+}
